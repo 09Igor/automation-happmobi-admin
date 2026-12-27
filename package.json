@@ -1,0 +1,15 @@
+{
+  "name": "automation-happmobi-admin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Testes E2E do módulo Admin > Usuários (Cypress)",
+  "scripts": {
+    "test": "node scripts/cypress.js run",
+    "test:ct09": "node scripts/cypress.js run --spec cypress/e2e/usuarios/ct09-criar-usuario.cy.js",
+    "test:bug03": "node scripts/cypress.js run --spec cypress/e2e/usuarios/bug03-cpf-invalido.cy.js",
+    "open": "node scripts/cypress.js open"
+  },
+  "devDependencies": {
+    "cypress": "13.17.0"
+  }
+}
