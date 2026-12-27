@@ -133,5 +133,5 @@ O token vai no cabeçalho `authorization`, sem `Bearer`.
 
 - commitar `cypress.env.json`, nem escrever o endereço do ambiente ou credenciais em arquivos do git;
 - inativar, reativar ou mudar perfis da conta de administrador usada nos testes: o BUG-01 apaga os perfis e a conta perde o acesso ao módulo;
-- fazer commit direto na `hml` ou na `main`: desenvolva na `develop` e promova por merge (`develop` → `hml` → `main`);
+- fazer commit direto na `develop`, na `hml` ou na `main`: desenvolva numa `feature/*` criada a partir da `develop` e promova por merge (`feature/*` → `develop` → `hml` → `main`);
 - fazer commit ou push sem pedido explícito.

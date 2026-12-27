@@ -50,11 +50,12 @@ scripts/cypress.js    # inicia o Cypress sem a variável do VS Code que o impede
 
 | Branch | Uso |
 |---|---|
-| `develop` | desenvolvimento |
+| `feature/*` | desenvolvimento, criada a partir da `develop` |
+| `develop` | integração |
 | `hml` | validação |
 | `main` | versão estável |
 
-As mudanças começam na `develop` e são promovidas por merge: `develop` → `hml` → `main`.
+As mudanças começam numa `feature/*` e são promovidas por merge: `feature/*` → `develop` → `hml` → `main`.
 
 ## Decisões
 
